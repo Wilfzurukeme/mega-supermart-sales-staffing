@@ -209,3 +209,23 @@ The Power BI data model brings together the datasets used to analyse retail sale
 The model supports the relationships and calculations required for the dashboard analysis.
 
 ![Power BI Data Model](Task%202%20Model%20view.png)
+
+## Dashboard Preview
+
+The following screenshots provide a visual overview of the Power BI dashboard developed for this project.
+
+### Dashboard View 1
+
+![Dashboard View 1](Dashboard%20Images/Image%201.png)
+
+### Dashboard View 2
+
+![Dashboard View 2](Dashboard%20Images/Image%202.png)
+
+### Dashboard View 3
+
+![Dashboard View 3](Dashboard%20Images/Image%203.png)
+
+### Dashboard View 4
+
+![Dashboard View 4](Dashboard%20Images/Image%204.png)
